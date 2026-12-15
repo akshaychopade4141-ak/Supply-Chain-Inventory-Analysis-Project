@@ -19,3 +19,8 @@ This project focuses on analyzing supply chain and inventory data using Power BI
 
 ## About Me
 I am an aspiring Data Analyst with knowledge of Power BI, SQL, and Excel.
+
+## Dashboard Preview
+
+![Power BI Dashboard](Dashboard.png)
+
