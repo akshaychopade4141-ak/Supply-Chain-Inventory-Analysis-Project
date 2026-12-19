@@ -24,6 +24,6 @@ I am an aspiring Data Analyst with knowledge of Power BI, SQL, and Excel.
 
 ![Dashboard 1](Dashboard.png.png)
 ![Dashboard 2](Dashboard.png%20(2).png)
-![Dashboard 3](Dashboard-3.png)
-![Dashboard 4](Dashboard-4.png)
+![Power BI Dashboard](Dashboard-3.png)
+![Power BI Dashboard](Dashboard-4.png)
 
